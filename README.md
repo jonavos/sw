@@ -1,6 +1,6 @@
 # sw
 
-A tiny terminal stopwatch. Counts up with millisecond precision until you press Ctrl-C.
+A tiny terminal stopwatch. Counts up with millisecond precision and reads single keypresses (no Enter needed) to take laps or quit.
 
 ## Build
 
@@ -14,7 +14,12 @@ go build -o sw .
 ./sw
 ```
 
-Press **Ctrl-C** to stop. The final time is printed on its own line.
+## Keys
+
+| Key | Action |
+| --- | --- |
+| **Space** | Freeze the current time on its own line, tagged `[N]`, and keep counting |
+| **q** or **Ctrl-C** | Print the current time and quit |
 
 ## Display
 
