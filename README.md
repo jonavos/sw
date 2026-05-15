@@ -18,7 +18,7 @@ go build -o sw .
 
 | Key | Action |
 | --- | --- |
-| **Space** | Freeze the current time on its own line, tagged `[N]`, and keep counting |
+| **Space** | Freeze the current time on its own line, tagged `#N`, and keep counting |
 | **q** or **Ctrl-C** | Print the current time and quit |
 
 ## Display

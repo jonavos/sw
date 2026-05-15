@@ -74,7 +74,7 @@ func main() {
 				quit()
 			case ' ':
 				print(time.Since(start))
-				fmt.Printf(" [%d]\r\n", lap)
+				fmt.Printf(" #%d\r\n", lap)
 				lap++
 			}
 		case <-sigs:
